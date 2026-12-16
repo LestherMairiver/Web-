@@ -36,6 +36,10 @@ El orquestador abre el plan de trabajo y asigna entregas concretas. Diseño reci
 
 ## 4. Diseñar el recorrido y la apariencia
 
+Con el objetivo del cliente definido, diseño puede partir de una plantilla de GetLayers. Si el cliente ya tiene una favorita, se revisa esa primero. Para el negocio de cortinas interesan una galería donde se aprecien las telas y una ficha desde la que sea fácil pedir medidas o cotización en el móvil. En el plan del pedido se anota el enlace a la plantilla elegida, qué secciones se aprovecharán y qué habrá que adaptar. [Catálogo de GetLayers](https://www.getlayers.ai/templates)
+
+Desarrollo puede usar el prompt disponible para generar una primera versión y adaptarla con las fotos, los textos y el contacto del negocio. La descarga directa del código fuente depende del plan. En este repositorio público documentamos la referencia y las adaptaciones propias. [Documentación de GetLayers](https://www.getlayers.ai/docs) · [Condiciones de uso](https://www.getlayers.ai/terms-of-use)
+
 Diseño dibuja primero cómo pasará una persona de la portada al catálogo, de ahí a la ficha de un modelo y finalmente a la cotización. En el boceto de la ficha coloca la foto, los datos útiles para elegir ese modelo y el botón «Cotizar este modelo». Después aplica tipografía, colores y fotos en una muestra de móvil y computadora.
 
 Tú le enseñas al cliente una página representativa y le pides una acción concreta, por ejemplo «encuentra una cortina para tu dormitorio y muéstrame cómo pedirías el precio». Su recorrido revela si entiende las categorías, qué información echa de menos y si encuentra el contacto. Reúnes sus comentarios en una sola lista. Diseño ajusta la propuesta y entrega al desarrollador el diseño acordado, los materiales y el comportamiento de los botones.
