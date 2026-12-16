@@ -26,8 +26,14 @@ Registrar cada avance relevante con su resultado, comprobaciones y pendientes. G
 - Verificación completada: `git ls-remote --symref origin HEAD` devolvió `main` y el commit remoto `76800bea0a747a8927d34e31cf2b35f2e9f65056`.
 - Verificación completada: `git push --dry-run origin codex/orquestador` aceptó la creación de la rama remota. Esa simulación verificó el permiso de escritura sin subir cambios.
 
+## 2026-12-16 · Documentación subida a GitHub
+
+- Se subió el commit `32af489f91a67ea13429cfcddbeb0302025d838b` a `origin/codex/orquestador` mediante SSH.
+- Se comprobó que el commit local coincidía con el devuelto por `git ls-remote --heads origin refs/heads/codex/orquestador`.
+- La rama quedó vinculada a su rama remota y el directorio del orquestador quedó sin cambios pendientes.
+- El acceso de escritura está operativo. La primera web sigue pendiente de definición.
+
 ## Pendientes al continuar
 
-- Subir la rama del orquestador y comprobar que el commit local coincida con el remoto.
 - Definir la primera web con el usuario. Consultar [Plan](PLAN.md) y [Requisitos](REQUISITOS.md).
 - Elegir y preparar la tecnología cuando conozcamos el alcance. Todavía no hay una web ejecutable ni pruebas funcionales realizadas.
