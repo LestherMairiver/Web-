@@ -78,6 +78,10 @@ Desarrollo publica la versión aceptada en el alojamiento acordado y conecta el 
 
 Abre el ZIP y localiza la carpeta que contiene `index.html`, los estilos y las imágenes. Esa carpeta es la que debe servir el alojamiento. Si hay otra carpeta por encima, usa la carpeta interior.
 
+**Si el cliente empieza sin dominio**, pregunta primero si ya tiene alojamiento web. Si también necesita alojamiento, elijan uno para sitios estáticos. Pueden subir allí la carpeta del ZIP y revisar la web con una dirección provisional mientras eligen el nombre definitivo.
+
+Pide al cliente el nombre comercial tal como quiere que aparezca y dos opciones para la dirección. Comprueba si están disponibles y preséntale el coste del registro, la renovación y, si corresponde, el alojamiento. Una vez elegido el nombre y aceptado el coste, el cliente registra el dominio a su nombre con un correo que controle. Con el dominio registrado, sigue el camino de publicación que corresponda a su alojamiento.
+
 **Si el cliente ya tiene alojamiento con cPanel**, abre **Domains**, busca su dominio y pulsa la ruta de **Document Root** para abrir la carpeta pública correcta. Si el dominio principal usa `public_html`, la portada debe quedar en `public_html/index.html`. Haz una copia de la web anterior si existe. En el administrador de archivos, sube el ZIP con **Upload**, selecciónalo y pulsa **Extract**. Conserva el ZIP de entrega fuera de la carpeta pública una vez extraído. Si el dominio ya apunta a ese alojamiento, abre la dirección para comprobar el resultado. Si está recién registrado, añade el dominio al alojamiento y configura en el proveedor DNS los registros web que indique ese alojamiento. [Dominios en cPanel](https://docs.cpanel.net/cpanel/domains/domains/138/) · [Administrador de archivos](https://docs.cpanel.net/cpanel/files/file-manager/110/)
 
 **Si el cliente solo tiene el dominio**, Netlify Drop es una opción para alojar el sitio. Los nombres de los menús siguientes corresponden a Netlify.
