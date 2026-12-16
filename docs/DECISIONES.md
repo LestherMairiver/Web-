@@ -15,5 +15,6 @@ Este registro conserva acuerdos vigentes y sus motivos. Si cambia una decisión,
 | D09 | 2026-12-16 | Usar una clave SSH exclusiva de este repositorio. | Permite acceso al repositorio sin cambiar la sesión de GitHub CLI. El usuario confirmó haberla registrado con escritura. |
 | D10 | 2026-12-16 | Usar GetLayers como biblioteca de plantillas para los pedidos web. | El usuario la indicó como herramienta de trabajo. Diseño evalúa la plantilla según el objetivo de cada cliente. |
 | D11 | 2026-12-16 | Usar Figma para el diseño y los prototipos del agente de UX/UI. | El cliente podrá revisar el recorrido y desarrollo recibirá las pantallas acordadas para implementarlas. |
+| D12 | 2026-12-16 | Preparar sitios estáticos de acceso público, sin cuentas de visitantes. | El usuario quiere entregar páginas que se abran directamente en el dominio del cliente. |
 
 Los detalles cambiantes de herramientas y accesos se mantienen en [Requisitos](REQUISITOS.md); las evidencias y los avances, en la [Bitácora](BITACORA.md).

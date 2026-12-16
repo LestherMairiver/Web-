@@ -10,6 +10,7 @@ Preparar este repositorio para crear páginas web con IA. El usuario ha asignado
 | --- | --- |
 | Lugar de trabajo | Código, documentación, planes y decisiones dentro de este repositorio. |
 | Coordinación | La IA principal actúa como orquestador. |
+| Tipo de entrega | Sitio web estático y público. El visitante abre el dominio y consulta las páginas sin registrarse ni iniciar sesión. Los archivos listos para publicar se pueden entregar en una carpeta o en un ZIP. |
 | Roles iniciales | Orquestador, diseño UX/UI, desarrollo web y calidad. |
 | Agentes independientes | No están configurados. Los roles se pueden desempeñar desde la misma IA. |
 | Tecnología | Se elegirá después de definir la primera web. |
