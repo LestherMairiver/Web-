@@ -74,6 +74,19 @@ Consolida sus observaciones en una lista y marca las correcciones incluidas y la
 
 Desarrollo publica la versión aceptada en el alojamiento acordado y conecta el dominio. Si ya hay una web en uso, antes del cambio se identifica la versión anterior y la forma de restaurarla. El cliente conserva la titularidad y los accesos que se hayan acordado para dominio y alojamiento.
 
+### Cómo publicar el ZIP de un sitio estático
+
+Abre el ZIP y localiza la carpeta que contiene `index.html`, los estilos y las imágenes. Esa carpeta es la que debe servir el alojamiento. Si hay otra carpeta por encima, usa la carpeta interior.
+
+**Si el cliente ya tiene alojamiento con cPanel**, abre **Domains**, busca su dominio y pulsa la ruta de **Document Root** para abrir la carpeta pública correcta. Si el dominio principal usa `public_html`, la portada debe quedar en `public_html/index.html`. Haz una copia de la web anterior si existe. En el administrador de archivos, sube el ZIP con **Upload**, selecciónalo y pulsa **Extract**. Conserva el ZIP de entrega fuera de la carpeta pública una vez extraído. Si el dominio ya apunta a ese alojamiento, abre la dirección para comprobar el resultado. Si está recién registrado, añade el dominio al alojamiento y configura en el proveedor DNS los registros web que indique ese alojamiento. [Dominios en cPanel](https://docs.cpanel.net/cpanel/domains/domains/138/) · [Administrador de archivos](https://docs.cpanel.net/cpanel/files/file-manager/110/)
+
+**Si el cliente solo tiene el dominio**, Netlify Drop es una opción para alojar el sitio. Los nombres de los menús siguientes corresponden a Netlify.
+
+1. Entra en el espacio de Netlify donde el cliente administrará la web. Descomprime el ZIP y arrastra la carpeta que contiene `index.html` a [Netlify Drop](https://app.netlify.com/drop). Abre la dirección provisional que termina en `netlify.app` y revisa portada, fotos y contacto. [Guía de publicación](https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/)
+2. En el proyecto abre **Domain management → Production domains → Add a domain → Add a domain you already own**. Escribe el dominio del cliente. [Asignar un dominio](https://docs.netlify.com/manage/domains/manage-domains/assign-a-domain-to-your-site-app/)
+3. Pulsa **Pending DNS verification** junto al dominio. En otra pestaña abre **DNS** en el proveedor que administra esos registros. Copia allí el tipo, nombre y valor que indica Netlify para el dominio raíz y para `www`. Guarda primero los valores anteriores si vas a reemplazar una web y conserva los registros del correo. [Configurar DNS externo](https://docs.netlify.com/manage/domains/configure-domains/configure-external-dns/)
+4. Comprueba que el dominio figure como verificado y que **Domain management → HTTPS** muestre el certificado activo. Para la entrega, comprueba que la visibilidad sea pública y abre el dominio con y sin `www` en una ventana privada. [Comprobar HTTPS](https://docs.netlify.com/manage/domains/troubleshooting-tips/)
+
 El orquestador y calidad abren la dirección pública y repiten las pruebas principales desde allí. Comprueban conexión HTTPS, portada, fichas, imágenes y cotización. Si el destino de contacto falla en producción, se corrige o se restaura la versión anterior según el caso. La entrega se registra con la URL definitiva y la versión efectivamente publicada.
 
 ## 9. Entregar al cliente y acordar el seguimiento
