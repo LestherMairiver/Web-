@@ -15,6 +15,7 @@ La rama propia del orquestador es `codex/orquestador`. El repositorio conserva l
 | Documento | Contenido |
 | --- | --- |
 | [Orquestación](docs/ORQUESTACION.md) | Responsabilidades, coordinación de ramas y forma de trabajo. |
+| [Del pedido a la entrega](docs/DEL-PEDIDO-A-LA-ENTREGA.md) | Guía para gestionar un encargo web, con un ejemplo de cortinas a medida. |
 | [Requisitos](docs/REQUISITOS.md) | Herramientas verificadas, accesos y datos que faltan para crear la primera web. |
 | [Decisiones](docs/DECISIONES.md) | Acuerdos del proyecto y sus motivos. |
 | [Bitácora](docs/BITACORA.md) | Trabajo realizado, comprobaciones y próximos pasos. |

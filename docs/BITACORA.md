@@ -39,5 +39,7 @@ Los primeros commits de documentación heredaron el autor global del equipo. Par
 
 ## Pendientes al continuar
 
+Se añadió la [guía del pedido a la entrega](DEL-PEDIDO-A-LA-ENTREGA.md) como referencia para futuros encargos. El caso de cortinas es un ejemplo de planificación.
+
 - Definir la primera web con el usuario. Consultar [Plan](PLAN.md) y [Requisitos](REQUISITOS.md).
 - Elegir y preparar la tecnología cuando conozcamos el alcance. Todavía no hay una web ejecutable ni pruebas funcionales realizadas.
