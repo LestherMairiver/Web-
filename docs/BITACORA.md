@@ -33,6 +33,10 @@ Registrar cada avance relevante con su resultado, comprobaciones y pendientes. G
 - La rama quedó vinculada a su rama remota y el directorio del orquestador quedó sin cambios pendientes.
 - El acceso de escritura está operativo. La primera web sigue pendiente de definición.
 
+## 2026-12-16 · Identidad de Git para el proyecto
+
+Los primeros commits de documentación heredaron el autor global del equipo. Para los siguientes se configuraron en este repositorio el nombre `LestherMairiver` y el correo `noreply` del commit inicial. Se comprobó el autor y el responsable del commit en los cuatro directorios de trabajo. Al retomar el proyecto desde otro equipo, `git var GIT_AUTHOR_IDENT` permite revisar la atribución antes de guardar cambios.
+
 ## Pendientes al continuar
 
 - Definir la primera web con el usuario. Consultar [Plan](PLAN.md) y [Requisitos](REQUISITOS.md).
