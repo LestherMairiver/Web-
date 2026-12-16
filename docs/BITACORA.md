@@ -1,0 +1,33 @@
+# Bitácora del proyecto
+
+Registrar cada avance relevante con su resultado, comprobaciones y pendientes. Git conserva el detalle de los archivos y los commits.
+
+## 2026-12-16 · Preparación inicial
+
+- Se vinculó la carpeta del proyecto con `LestherMairiver/Web-` y se descargó su rama `main`.
+- Se documentaron los roles, las instrucciones para agentes y el plan inicial en el commit `ac13424`, desde `codex/preparativos-orquestacion`.
+- La cuenta de GitHub CLI `LestherMai` tenía acceso de lectura, por lo que esa conexión no habilitaba subir los preparativos.
+
+## 2026-12-16 · Rama propia y continuidad
+
+- El usuario pidió conservar dentro del repositorio todo lo necesario para trabajar y hacerlo desde una rama propia.
+- Se creó `codex/orquestador` a partir de los preparativos, en un directorio de trabajo separado y vinculado a este chat.
+- Se observaron ramas para diseño, desarrollo y calidad. Los cambios sin confirmar de la carpeta compartida se dejaron intactos.
+- Se añadieron las guías de orquestación, requisitos, decisiones y conexión SSH, con enlaces desde el README y reglas de mantenimiento en `AGENTS.md`.
+- Comprobaciones del entorno: Git `2.54.0.windows.1`, GitHub CLI `2.93.0`, Node.js `v24.22.3`; npm no disponible en el PATH de esta sesión.
+- Revisión documental completada: 24 enlaces locales válidos y `git diff --cached --check` sin errores. No corresponde ejecutar pruebas de una aplicación porque todavía no existe una implementación.
+
+## 2026-12-16 · Acceso SSH
+
+- El usuario proporcionó la URL SSH y se configuró `origin` para usarla.
+- El equipo no tenía un directorio SSH ni una identidad configurada. Se generó una clave exclusiva fuera del repositorio.
+- Se configuró la clave pública de servidor de GitHub usando su documentación oficial. La clave privada del equipo permanece fuera de Git.
+- Se abrió el formulario de claves del repositorio y el usuario confirmó que registró la clave pública con permiso de escritura.
+- Verificación completada: `git ls-remote --symref origin HEAD` devolvió `main` y el commit remoto `76800bea0a747a8927d34e31cf2b35f2e9f65056`.
+- Verificación completada: `git push --dry-run origin codex/orquestador` aceptó la creación de la rama remota. Esa simulación verificó el permiso de escritura sin subir cambios.
+
+## Pendientes al continuar
+
+- Subir la rama del orquestador y comprobar que el commit local coincida con el remoto.
+- Definir la primera web con el usuario. Consultar [Plan](PLAN.md) y [Requisitos](REQUISITOS.md).
+- Elegir y preparar la tecnología cuando conozcamos el alcance. Todavía no hay una web ejecutable ni pruebas funcionales realizadas.

@@ -7,10 +7,13 @@
 - El orquestador organiza las tareas, identifica dependencias, integra los cambios y comprueba que resuelvan la necesidad del usuario.
 - Los roles se describen en `docs/OPERADORES.md`. Son responsabilidades; no implican que existan agentes ejecutándose. No iniciar subagentes automáticamente. Delegar solo cuando el usuario lo solicite o autorice explícitamente.
 - Mantener dentro del repositorio el código, las instrucciones, las decisiones y el estado del proyecto. No guardar credenciales ni otros secretos.
+- El usuario pidió documentar todo lo necesario para continuar el proyecto y mantener una rama propia del orquestador: `codex/orquestador`.
+- Mantener las instrucciones operativas en `docs/ORQUESTACION.md`, los requisitos en `docs/REQUISITOS.md`, los acuerdos en `docs/DECISIONES.md` y los avances en `docs/BITACORA.md`. Registrar información útil del proyecto sin copiar conversaciones completas ni secretos.
 
 ## Antes de implementar
 
 1. Leer `README.md`, `docs/OPERADORES.md` y `docs/PLAN.md`.
+   Para retomar el trabajo del orquestador, leer también `docs/ORQUESTACION.md`, `docs/REQUISITOS.md`, `docs/DECISIONES.md` y las últimas entradas de `docs/BITACORA.md`.
 2. Revisar el estado de Git y respetar los cambios existentes del usuario.
 3. Determinar el resultado solicitado y el trabajo mínimo necesario para completarlo.
 4. Consultar al usuario cuando falte una decisión que afecte el objetivo, el contenido del negocio o el alcance. Avanzar con las tareas independientes mientras tanto.
@@ -20,6 +23,8 @@
 
 - Mantener las decisiones y tareas vigentes en `docs/PLAN.md`.
 - Para ramas nuevas de trabajo, usar el prefijo `codex/`.
+- Trabajar en un directorio de trabajo de Git separado por rol cuando haya sesiones concurrentes. No cambiar la rama de una carpeta que esté usando otra sesión. La configuración de `origin` se comparte entre los directorios del mismo repositorio.
+- Actualizar la documentación afectada junto con cada cambio relevante: decisiones, comandos, accesos requeridos, comprobaciones y pendientes. Evitar duplicar datos que ya tienen un documento de referencia.
 - Hacer cambios pequeños y coherentes con el objetivo. No sobrescribir trabajo ajeno ni forzar cambios en el historial remoto.
 - Diseñar para móvil y escritorio, con HTML semántico, navegación por teclado y formularios con etiquetas.
 - Usar contenido del usuario o identificar claramente los textos de ejemplo. No inventar testimonios, clientes, certificaciones ni datos comerciales.

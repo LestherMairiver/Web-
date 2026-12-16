@@ -8,6 +8,18 @@ Este repositorio reúne el código, las decisiones y la documentación de nuestr
 2. Define la primera web en el [plan del proyecto](docs/PLAN.md).
 3. Sigue las [instrucciones para agentes](AGENTS.md) al trabajar en este repositorio.
 
+## Documentación del orquestador
+
+La rama propia del orquestador es `codex/orquestador`. El repositorio conserva la información necesaria para retomar el trabajo en otra sesión.
+
+| Documento | Contenido |
+| --- | --- |
+| [Orquestación](docs/ORQUESTACION.md) | Responsabilidades, coordinación de ramas y forma de trabajo. |
+| [Requisitos](docs/REQUISITOS.md) | Herramientas verificadas, accesos y datos que faltan para crear la primera web. |
+| [Decisiones](docs/DECISIONES.md) | Acuerdos del proyecto y sus motivos. |
+| [Bitácora](docs/BITACORA.md) | Trabajo realizado, comprobaciones y próximos pasos. |
+| [Conexión SSH](docs/CONEXION-SSH.md) | Configuración del repositorio, clave pública y verificación del acceso. |
+
 ## Equipo inicial
 
 | Operador | Responsabilidad |

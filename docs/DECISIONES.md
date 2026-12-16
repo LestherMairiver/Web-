@@ -1,0 +1,17 @@
+# Decisiones del proyecto
+
+Este registro conserva acuerdos vigentes y sus motivos. Si cambia una decisión, registrar el nuevo acuerdo y actualizar los documentos afectados.
+
+| ID | Fecha | Decisión | Motivo |
+| --- | --- | --- | --- |
+| D01 | 2026-12-16 | Usar `LestherMairiver/Web-` para el proyecto. | Repositorio indicado por el usuario. |
+| D02 | 2026-12-16 | La IA principal actúa como orquestador. | Encargo explícito del usuario para organizar el trabajo. |
+| D03 | 2026-12-16 | Mantener la documentación necesaria dentro del repositorio. | Permitir continuidad, revisión y acceso desde otras sesiones. |
+| D04 | 2026-12-16 | Usar `codex/orquestador` como rama propia de coordinación. | El usuario solicitó una rama propia para documentar el trabajo. |
+| D05 | 2026-12-16 | Separar los directorios de trabajo por rol. | Se observaron otras ramas y modificaciones en la carpeta compartida; el aislamiento evita interferir con ellas. |
+| D06 | 2026-12-16 | Comenzar con orquestación, UX/UI, desarrollo y calidad. | Cubren una primera web; las especialidades adicionales dependen de sus funciones. |
+| D07 | 2026-12-16 | Elegir la tecnología después de definir la primera web. | Todavía no se conocen sus funciones ni el alcance. |
+| D08 | 2026-12-16 | Cambiar `origin` de HTTPS a SSH. | El usuario proporcionó `git@github.com:LestherMairiver/Web-.git` y pidió usar esa conexión. |
+| D09 | 2026-12-16 | Usar una clave SSH exclusiva de este repositorio. | Permite acceso al repositorio sin cambiar la sesión de GitHub CLI. El usuario confirmó haberla registrado con escritura. |
+
+Los detalles cambiantes de herramientas y accesos se mantienen en [Requisitos](REQUISITOS.md); las evidencias y los avances, en la [Bitácora](BITACORA.md).

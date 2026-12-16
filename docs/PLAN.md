@@ -19,7 +19,7 @@ Preparar este repositorio para crear páginas web con IA. El usuario ha asignado
 - [x] Vincular el repositorio remoto al proyecto local.
 - [x] Documentar el rol del orquestador y las responsabilidades del equipo.
 - [x] Crear instrucciones para futuros agentes que trabajen en el repositorio.
-- [ ] Confirmar acceso de escritura a GitHub para subir los cambios. La última consulta indicó acceso de lectura para la cuenta autenticada.
+- [x] Confirmar acceso de escritura por SSH: lectura remota y simulación de subida de `codex/orquestador` completadas. Detalles en [Conexión SSH](CONEXION-SSH.md).
 - [ ] Definir la primera web y sus criterios de aceptación.
 - [ ] Elegir la tecnología y preparar un entorno que permita ejecutarla.
 
@@ -41,3 +41,13 @@ No hace falta responder todo de una vez. El siguiente paso es elegir qué web co
 ## Criterio para terminar la preparación
 
 La preparación estará completa cuando tengamos un objetivo y un alcance inicial claros, acceso de escritura al repositorio y las instrucciones para ejecutar y revisar la primera implementación.
+
+## Preparativos del orquestador
+
+- [x] Crear la rama propia `codex/orquestador` con un directorio de trabajo aislado.
+- [x] Vincular ese directorio a este chat.
+- [x] Documentar el flujo de trabajo, los requisitos y las decisiones.
+- [x] Crear una bitácora para poder retomar el proyecto.
+- [x] Configurar `origin` con la URL SSH indicada por el usuario.
+
+Consultar los [requisitos vigentes](REQUISITOS.md) para identificar qué hace falta antes de construir la primera web y la [bitácora](BITACORA.md) para conocer los avances.
