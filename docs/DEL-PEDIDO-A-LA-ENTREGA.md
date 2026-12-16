@@ -40,9 +40,9 @@ Con el objetivo del cliente definido, diseño puede partir de una plantilla de G
 
 Desarrollo puede usar el prompt disponible para generar una primera versión y adaptarla con las fotos, los textos y el contacto del negocio. La descarga directa del código fuente depende del plan. En este repositorio público documentamos la referencia y las adaptaciones propias. [Documentación de GetLayers](https://www.getlayers.ai/docs) · [Condiciones de uso](https://www.getlayers.ai/terms-of-use)
 
-Diseño dibuja primero cómo pasará una persona de la portada al catálogo, de ahí a la ficha de un modelo y finalmente a la cotización. En el boceto de la ficha coloca la foto, los datos útiles para elegir ese modelo y el botón «Cotizar este modelo». Después aplica tipografía, colores y fotos en una muestra de móvil y computadora.
+En Figma, diseño usa la plantilla elegida como referencia y adapta la portada, el catálogo y una ficha con las fotos y los textos del negocio. Prepara vistas para móvil y computadora. En el prototipo conecta las pantallas hasta «Cotizar este modelo» y anota qué modelo debe aparecer en el mensaje al abrir WhatsApp.
 
-Tú le enseñas al cliente una página representativa y le pides una acción concreta, por ejemplo «encuentra una cortina para tu dormitorio y muéstrame cómo pedirías el precio». Su recorrido revela si entiende las categorías, qué información echa de menos y si encuentra el contacto. Reúnes sus comentarios en una sola lista. Diseño ajusta la propuesta y entrega al desarrollador el diseño acordado, los materiales y el comportamiento de los botones.
+Tú compartes el prototipo de Figma con el cliente y le pides «encuentra una cortina para tu dormitorio y muéstrame cómo pedirías el precio». Sus comentarios quedan junto a la pantalla correspondiente. Diseño incorpora los cambios acordados y entrega a desarrollo y calidad el enlace a las pantallas aprobadas, los recursos y las notas sobre los botones. En el plan del pedido se identifica la versión aprobada para que ambos equipos revisen el mismo diseño.
 
 ## 5. Construir la versión que se puede probar
 

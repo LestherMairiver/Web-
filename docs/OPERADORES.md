@@ -7,7 +7,7 @@ Un operador es un rol con una responsabilidad concreta. Para una primera web no 
 | Operador | Qué recibe | Qué hace | Qué entrega |
 | --- | --- | --- | --- |
 | **Orquestador — IA principal** | La idea del usuario y el estado del repositorio. | Aclara el objetivo, propone un alcance, ordena las tareas, coordina los roles y comprueba el resultado. | Plan vigente, decisiones documentadas y una entrega integrada con su estado de verificación. |
-| **Diseño UX/UI** | Público, objetivo, contenido e identidad visual disponibles. | Define la estructura de las páginas, la navegación, la jerarquía visual y los diseños de móvil y escritorio. | Estructura y propuesta visual suficientes para implementar. |
+| **Diseño UX/UI** | Objetivo, público, contenido, identidad visual y plantilla de GetLayers elegida, si aplica. | Diseña en Figma las pantallas de móvil y escritorio y conecta el recorrido principal para probarlo con el cliente. | Enlace a las pantallas aprobadas en Figma y notas de interacción para desarrollo y calidad. |
 | **Desarrollo web** | Alcance, diseño y contenido acordados. | Construye las páginas, estilos, interacciones e integraciones necesarias. | Código funcional e instrucciones para ejecutarlo. |
 | **Calidad (QA)** | La implementación y los criterios de aceptación. | Revisa los recorridos principales, enlaces, formularios, teclado, presentación en distintos tamaños y errores relevantes. | Comprobaciones realizadas, fallos encontrados y verificación de las correcciones. |
 
