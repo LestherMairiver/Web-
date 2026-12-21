@@ -41,5 +41,5 @@ Los primeros commits de documentación heredaron el autor global del equipo. Par
 
 Se añadió la [guía del pedido a la entrega](DEL-PEDIDO-A-LA-ENTREGA.md) como referencia para futuros encargos. El caso de cortinas es un ejemplo de planificación.
 
-- Definir la primera web con el usuario. Consultar [Plan](PLAN.md) y [Requisitos](REQUISITOS.md).
-- Elegir y preparar la tecnología cuando conozcamos el alcance. Todavía no hay una web ejecutable ni pruebas funcionales realizadas.
+- Se preparó Auralis como primera demo ejecutable. El pedido especifica una X, una mano, una ola y un árbol animados en una sola página. El HTML se entrega localmente y los resultados de las pruebas están en el [plan](PLAN.md).
+- Para una futura publicación se deberá acordar el alojamiento y el dominio.

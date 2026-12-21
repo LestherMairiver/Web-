@@ -32,6 +32,8 @@ La rama propia del orquestador es `codex/orquestador`. El repositorio conserva l
 
 Son responsabilidades de trabajo: una misma IA puede desempeñar varios roles. Esta documentación no crea agentes independientes ni instala herramientas.
 
-## Estado inicial
+## Ver la primera web
 
-El repositorio está vinculado al proyecto local. La primera web, su tecnología y su alojamiento están pendientes de definición. Todavía no hay una aplicación ni comandos de instalación o ejecución.
+**Auralis** es una demo de un estudio creativo ficticio. En el equipo donde se preparó la entrega, abre `entregas/auralis/index.html` en el navegador con conexión a Internet. El recorrido animado carga sus bibliotecas y recursos gráficos desde las direcciones indicadas en el pedido. El archivo se entrega por separado de este repositorio público.
+
+Para comprobar la entrega, recorre las cuatro escenas, vuelve al inicio y prueba el menú móvil y el formulario de demostración. El [plan del proyecto](docs/PLAN.md) recoge el alcance y los resultados.
