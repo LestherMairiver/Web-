@@ -2,7 +2,18 @@
 
 ## Objetivo actual
 
-Crear y revisar la demo de Auralis a partir del ZIP y las especificaciones entregadas por el usuario. La IA principal coordina el trabajo como orquestador.
+Definir la identidad de la marca del usuario para su web de marketing digital. La maqueta de Auralis sirve como referencia visual. El nombre comercial, los servicios concretos y el público están por definir.
+
+### Cómo trabajaremos la identidad
+
+| Etapa propuesta | Trabajo y resultado |
+| --- | --- |
+| Entender el negocio | El usuario describe a su primer cliente ideal, el servicio que le ofrecería y el problema que resolvería. El orquestador lo resume en una frase que el usuario pueda usar para presentar el negocio. |
+| Encontrar la voz | A partir de esa frase, elegimos cómo hablarle al cliente. Lo probamos con un titular de portada y el texto de un botón. Si hace falta un nombre, exploramos opciones en esta etapa. |
+| Elegir el aspecto | UX/UI propone dos direcciones en Figma sobre la misma portada, con el mismo mensaje. El usuario compara el logotipo, el color, la tipografía y el uso del movimiento en móvil y escritorio. |
+| Llevar la identidad a la web | Diseño recoge la opción elegida en una guía breve. El constructor aplica los estilos y textos a la maqueta. Calidad comprueba legibilidad, contraste y navegación. |
+
+La primera conversación parte de un encargo concreto que al usuario le gustaría recibir. Las cifras, los servicios y los textos de muestra de Auralis pertenecen a la demo.
 
 ## Decisiones tomadas
 
