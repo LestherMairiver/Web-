@@ -16,5 +16,6 @@ Este registro conserva acuerdos vigentes y sus motivos. Si cambia una decisión,
 | D10 | 2026-12-16 | Usar GetLayers como biblioteca de plantillas para los pedidos web. | El usuario la indicó como herramienta de trabajo. Diseño evalúa la plantilla según el objetivo de cada cliente. |
 | D11 | 2026-12-16 | Usar Figma para el diseño y los prototipos del agente de UX/UI. | El cliente podrá revisar el recorrido y desarrollo recibirá las pantallas acordadas para implementarlas. |
 | D12 | 2026-12-16 | Preparar sitios estáticos de acceso público, sin cuentas de visitantes. | El usuario quiere entregar páginas que se abran directamente en el dominio del cliente. |
+| D13 | 2026-12-23 | Aplicar el nombre Mairiver y la paleta acordada a una variante local de Auralis. | El usuario quiere ver la identidad en la maqueta antes de continuar el diseño. Los colores y sus usos se detallan en el [plan](PLAN.md). |
 
 Los detalles cambiantes de herramientas y accesos se mantienen en [Requisitos](REQUISITOS.md); las evidencias y los avances, en la [Bitácora](BITACORA.md).

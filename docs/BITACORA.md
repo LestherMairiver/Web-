@@ -44,3 +44,7 @@ Se añadió la [guía del pedido a la entrega](DEL-PEDIDO-A-LA-ENTREGA.md) como 
 - Se preparó Auralis como primera demo ejecutable. El pedido especifica una X, una mano, una ola y un árbol animados en una sola página. El HTML se entrega localmente y los resultados de las pruebas están en el [plan](PLAN.md).
 - Para una futura publicación se deberá acordar el alojamiento y el dominio.
 - El usuario retomó la identidad de su marca tras revisar la maqueta. Se registró el proceso propuesto en el [plan](PLAN.md). El primer dato pendiente es qué cliente quiere atender y qué encargo le gustaría recibir.
+
+## Estudio técnico de Mairiver
+
+El constructor estudió cómo se combinan los colores de CSS y Three.js. Diseño probó el cambio entre el menú móvil y el de escritorio. Calidad bloqueó la descarga de Three.js y probó el contacto en la versión estática. El orquestador repitió la revisión con JavaScript desactivado y comprobó que el contacto queda inaccesible. Los resultados y ejercicios están en la [guía de formación web](FORMACION-WEB.md).

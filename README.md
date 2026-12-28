@@ -15,6 +15,7 @@ La rama propia del orquestador es `codex/orquestador`. El repositorio conserva l
 | Documento | Contenido |
 | --- | --- |
 | [Orquestación](docs/ORQUESTACION.md) | Responsabilidades, coordinación de ramas y forma de trabajo. |
+| [Formación web del equipo](docs/FORMACION-WEB.md) | Qué debe dominar cada agente y cómo practicarlo en la maqueta de Mairiver. |
 | [Del pedido a la entrega](docs/DEL-PEDIDO-A-LA-ENTREGA.md) | Guía para gestionar un encargo web, con un ejemplo de cortinas a medida. |
 | [Requisitos](docs/REQUISITOS.md) | Herramientas verificadas, accesos y datos que faltan para crear la primera web. |
 | [Decisiones](docs/DECISIONES.md) | Acuerdos del proyecto y sus motivos. |
@@ -32,8 +33,10 @@ La rama propia del orquestador es `codex/orquestador`. El repositorio conserva l
 
 Son responsabilidades de trabajo: una misma IA puede desempeñar varios roles. Esta documentación no crea agentes independientes ni instala herramientas.
 
-## Ver la primera web
+## Ver las maquetas
 
 **Auralis** es una demo de un estudio creativo ficticio. En el equipo donde se preparó la entrega, abre `entregas/auralis/index.html` en el navegador con conexión a Internet. El recorrido animado carga sus bibliotecas y recursos gráficos desde las direcciones indicadas en el pedido. El archivo se entrega por separado de este repositorio público.
+
+**Mairiver** es la variante de la misma maqueta con la identidad de la agencia. Para revisarla, abre `entregas/mairiver/index.html` en el equipo de la entrega. Usa azul petróleo como color principal, turquesa en los detalles y coral en los botones. Los textos y el formulario son de demostración.
 
 Para comprobar la entrega, recorre las cuatro escenas, vuelve al inicio y prueba el menú móvil y el formulario de demostración. El [plan del proyecto](docs/PLAN.md) recoge el alcance y los resultados.

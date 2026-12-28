@@ -1,0 +1,36 @@
+# Formación web del equipo de Mairiver
+
+## Cómo está hecha nuestra maqueta
+
+La entrega local está en `entregas/mairiver/index.html`. Para orientarse en ese archivo, conviene seguir **un solo recorrido**, desde el botón de la portada hasta el formulario de contacto.
+
+1. **HTML da estructura y significado.** Busca `href="#envision"`. El elemento es un enlace porque lleva a la sección de contacto. Dentro de esa sección hay un formulario con etiquetas, dos campos y un botón de envío.
+2. **CSS decide cómo se ve y cómo se adapta.** Busca `.solid`, `.ghost` y las variables de color en `:root`. Los enlaces de la portada y el botón del formulario comparten el coral. Una regla de pantalla pequeña cambia la distribución de los controles.
+3. **JavaScript coordina el comportamiento.** Sigue `jump()`, `progress()` y `frame()`. El clic inicia el desplazamiento y la posición de la página determina qué escena se ve. El atributo `inert` impide que el teclado entre en partes del recorrido que están ocultas. Al enviar el formulario, el código muestra un mensaje local de demostración.
+4. **El navegador carga y combina los recursos.** La red suministra bibliotecas, fuentes y datos de partículas. Three.js dibuja las figuras en un lienzo y CSS superpone textos y luces. La página también incluye imágenes estáticas para el modo de movimiento reducido o cuando falla el motor 3D.
+
+Quien empieza puede seguir este orden de estudio y usar las herramientas del navegador **Elementos**, **Consola** y **Red** para relacionar cada concepto con lo que ve en pantalla. [Curso de desarrollo web de MDN en español](https://developer.mozilla.org/es/docs/Learn_web_development)
+
+## Qué debe dominar cada rol
+
+| Rol | Conocimientos que debe dominar | Práctica para demostrarlo |
+| --- | --- | --- |
+| **Orquestador** | Leer HTML, CSS y JavaScript para seguir una función de principio a fin. Entender dependencias, ramas y cambios de Git, revisar entregas y distinguir archivo local, alojamiento y dominio. | Convertir «coral para los botones» en un encargo verificable. Identificar los controles, comprobar sus estilos en el navegador y seguir la acción hasta el formulario. Explicar al usuario si se trata de una demostración o de una consulta realmente recibida. |
+| **Diseño UX/UI** | Jerarquía de contenido, tipografía, contraste, navegación por teclado y diseño adaptable. Traducir componentes, variables y Auto Layout de Figma a reglas de Flexbox, Grid y estados de interacción. Leer los atributos del menú para comprender qué tiene que pasar cuando cambia el foco. | Diseñar la cabecera en Figma a 390 y 1280 px, con el menú cerrado y abierto y un control con foco visible. Compararla con la web justo a 767 y 768 px, donde cambia la navegación. Entregar tamaños, estados y reglas para que el constructor pueda reproducirla. |
+| **Constructor web** | HTML semántico y formularios. Selectores, cascada, modelo de caja, variables y consultas de medios en CSS. DOM, eventos, módulos, operaciones asíncronas y manejo de fallos en JavaScript. Para esta maqueta también necesita conocer Three.js, carga de recursos y coste de dibujar cada fotograma. | Seguir el botón hasta el contacto y reproducir las cuatro escenas al avanzar y retroceder. Ante un tono inesperado, aislar las luces CSS, la iluminación 3D y los efectos finales. Comparar capturas del resultado compuesto antes de dar el color por resuelto. |
+| **Calidad (QA)** | Inspeccionar el HTML real, los estilos calculados, el foco, la validación y la consola. Usar DevTools y Playwright para reproducir acciones, tamaños de pantalla, preferencias de movimiento y fallos de red. | En móvil, abrir el menú con Enter y cerrarlo con Escape. Bloquear Three.js y llegar al contacto por la ruta estática. Probar un correo inválido y otro válido. Registrar el mensaje visible, si hubo una petición de envío y los errores observados. |
+
+## Qué aprendimos al revisar Mairiver
+
+- **Diseño.** El color del botón coral con texto petróleo da un contraste aproximado de **4,96 a 1** con esos rellenos opacos. Los titulares flotan sobre una escena cambiante y requieren una revisión visual aparte. UX/UI comprobó en Chrome, con movimiento reducido, que el menú cambia entre 767 y 768 px y que la página cabe a 390, 767, 768 y 1280 px de ancho. La reproducción en Figma queda como ejercicio. [Auto Layout en Figma](https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma) · [Menús accesibles según W3C](https://www.w3.org/WAI/tutorials/menus/)
+- **Construcción.** Las capas `.rays`, `.glint` y `.bokeh` se mezclan sobre el lienzo. Dentro de este, el motor combina las escenas, añade resplandor y viñeta y convierte los colores para la pantalla. Una variable CSS puede contener el tono correcto aunque el fotograma resulte demasiado oscuro. El selector apropiado para verificar un botón y la captura apropiada para verificar una escena responden a dos preguntas distintas. [Mezcla de capas en CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mix-blend-mode) · [Etapa de salida de Three.js](https://threejs.org/docs/pages/OutputPass.html)
+- **Calidad.** QA bloqueó la descarga de Three.js en Chrome con móvil emulado a 390 × 844. Terminó la precarga, apareció la versión estática y se pudo llegar al formulario con el menú. El foco regresó al botón al pulsar Escape. El correo inválido activó la validación del navegador. Con datos válidos apareció el mensaje de demostración, sin petición POST ni errores de JavaScript en esa prueba. [Simulación de fallos de red con Playwright](https://playwright.dev/docs/network) · [Foco visible según W3C](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html)
+- **Coordinación.** Al comparar las capturas de los cuatro actos, el orquestador detectó zonas casi negras y reflejos cálidos en la ola, aunque Chrome mostraba el coral y el petróleo correctos en los botones. Esa evidencia permitió pedir al constructor una corrección de la escena sin rediseñar los controles.
+
+Para una próxima entrega, cada rol puede demostrar lo aprendido con un encargo breve, el resultado observado y una prueba que otro agente pueda repetir. Los recorridos anteriores se comprobaron en Chrome; probar dispositivos físicos y otros navegadores aporta evidencia adicional.
+
+## Segunda práctica · HTML disponible al cargar
+
+El orquestador abrió la maqueta en Chrome con JavaScript desactivado. El navegador mostró el título de la pestaña, el encabezado Mairiver, una frase de muestra y la indicación de habilitar JavaScript. El idioma declarado era inglés y el navegador encontró cero enlaces y cero campos de contacto en el contenido visible.
+
+La prueba de calidad con Three.js bloqueado sí permitió llegar al formulario porque el código de la página pudo activar las escenas estáticas. Para la versión comercial, el ejercicio consiste en preparar una descripción en español de Google Ads, SEO y desarrollo web junto con una vía de contacto acordada, incorporarla al HTML y comprobar que ambas son visibles con y sin JavaScript. La indexación se verifica sobre la web publicada. [SEO en páginas con JavaScript según Google](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics?hl=es)

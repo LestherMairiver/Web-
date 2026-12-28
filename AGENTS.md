@@ -16,6 +16,7 @@
    Para retomar el trabajo del orquestador, leer también `docs/ORQUESTACION.md`, `docs/REQUISITOS.md`, `docs/DECISIONES.md` y las últimas entradas de `docs/BITACORA.md`.
 2. Revisar el estado de Git y respetar los cambios existentes del usuario.
 3. Determinar el resultado solicitado y el trabajo mínimo necesario para completarlo.
+   Para estudiar una parte de la web, usar la [guía de formación por rol](docs/FORMACION-WEB.md) y contrastar sus ejemplos con el código actual.
 4. Consultar al usuario cuando falte una decisión que afecte el objetivo, el contenido del negocio o el alcance. Avanzar con las tareas independientes mientras tanto.
 5. Elegir las herramientas según las necesidades reales. No añadir frameworks, bases de datos ni servicios sin una función concreta.
 

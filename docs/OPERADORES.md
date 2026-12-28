@@ -13,7 +13,7 @@ Un operador es un rol con una responsabilidad concreta. Para una primera web no 
 
 **El usuario dirige el proyecto:** aporta el objetivo y los datos del negocio, decide las preferencias importantes y evalúa si el resultado responde a lo que necesita. No tiene que resolver cada detalle técnico.
 
-El orquestador sigue siendo responsable del resultado aunque una tarea se realice desde otro rol. Si más adelante se autorizan agentes separados, cada uno debe recibir una tarea delimitada, los archivos que puede modificar y un resultado esperado.
+El orquestador sigue siendo responsable del resultado aunque una tarea se realice desde otro rol. Cada agente que reciba un encargo debe conocer su alcance y el resultado esperado. La [guía de formación web](FORMACION-WEB.md) recoge las competencias de cada rol y ejemplos de cómo demostrarlas en Mairiver.
 
 ## Especialidades que se incorporan cuando hacen falta
 

@@ -2,7 +2,17 @@
 
 ## Objetivo actual
 
-Definir la identidad de la marca del usuario para su web de marketing digital. La maqueta de Auralis sirve como referencia visual. El nombre comercial, los servicios concretos y el público están por definir.
+Estudiar cómo está construida la maqueta de **Mairiver** y preparar a cada rol para trabajar sobre ella. El constructor, UX/UI y calidad revisaron el código y el comportamiento de la web. La [guía de formación](FORMACION-WEB.md) recoge sus hallazgos y ejercicios. La marca se dirige al mercado nicaragüense y ofrece marketing digital, gestión de Google Ads, SEO y desarrollo web.
+
+### Identidad de Mairiver
+
+| Color | Código | Uso acordado |
+| --- | --- | --- |
+| Azul petróleo | `#123E49` | Color principal. Define el fondo y la atmósfera de las escenas. |
+| Turquesa | `#59D7CA` | Color secundario para partículas y detalles gráficos. |
+| Coral | `#FF886B` | Botones y llamadas a la acción, con texto azul petróleo. |
+
+El usuario encargó al constructor una primera adaptación de nombre y color. La entrega local de esta variante se guarda en `entregas/mairiver/index.html`. Los textos en inglés y las cifras siguen siendo contenido de muestra de la plantilla.
 
 ### Cómo trabajaremos la identidad
 
@@ -23,7 +33,7 @@ La primera conversación parte de un encargo concreto que al usuario le gustarí
 | Coordinación | La IA principal actúa como orquestador. |
 | Tipo de entrega | Sitio web estático y público. El visitante abre el dominio y consulta las páginas sin registrarse ni iniciar sesión. Los archivos listos para publicar se pueden entregar en una carpeta o en un ZIP. |
 | Roles iniciales | Orquestador, diseño UX/UI, desarrollo web y calidad. |
-| Agentes independientes | No están configurados. Los roles se pueden desempeñar desde la misma IA. |
+| Delegación | El orquestador asigna trabajo a un agente cuando el usuario lo solicita. El constructor recibió el encargo de aplicar la identidad de Mairiver. |
 | Tecnología de Auralis | Un HTML con CSS y JavaScript integrados. Three.js 0.180.0 dibuja las escenas y Lenis 1.3.19 suaviza el desplazamiento. |
 
 ## Estado de preparación
