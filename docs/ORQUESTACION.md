@@ -34,6 +34,7 @@ Las modificaciones de este orquestador se guardan y se suben a su rama cuando ha
 | Herramientas, accesos y datos pendientes | [Requisitos](REQUISITOS.md) |
 | Acuerdos que afectan al proyecto | [Decisiones](DECISIONES.md) |
 | Resultados y continuidad entre sesiones | [Bitácora](BITACORA.md) |
+| Historial compartido de cambios de Mairiver | `docs/CAMBIOS-MAIRIVER.md` en la rama local `codex/desarrollo-web`. La [bitácora de coordinación](BITACORA.md#registro-compartido-de-cambios-de-mairiver) identifica el commit inicial y la entrega. |
 | Configuración de acceso al repositorio | [Conexión SSH](CONEXION-SSH.md) |
 
 Actualizar el documento que corresponda cuando cambie su información. Registrar los hechos y sus motivos prácticos; no copiar mensajes enteros ni valores de credenciales.

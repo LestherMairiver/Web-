@@ -48,3 +48,9 @@ Se añadió la [guía del pedido a la entrega](DEL-PEDIDO-A-LA-ENTREGA.md) como 
 ## Estudio técnico de Mairiver
 
 El constructor estudió cómo se combinan los colores de CSS y Three.js. Diseño probó el cambio entre el menú móvil y el de escritorio. Calidad bloqueó la descarga de Three.js y probó el contacto en la versión estática. El orquestador repitió la revisión con JavaScript desactivado y comprobó que el contacto queda inaccesible. Los resultados y ejercicios están en la [guía de formación web](FORMACION-WEB.md).
+
+## Registro compartido de cambios de Mairiver
+
+Por acuerdo del usuario, orquestación, UX/UI, desarrollo y calidad consultan `docs/CAMBIOS-MAIRIVER.md` en `codex/desarrollo-web` antes de retomar la web. Desarrollo abrió el registro en el commit local `17fd916`. Quien realiza un cambio guarda el trabajo en Git o en la entrega local identificada y registra antes de cerrar qué cambió, el motivo, la ruta, el commit o respaldo, las comprobaciones y los pendientes.
+
+El Inicio animado de desarrollo está en `entregas/mairiver/index.html` dentro del directorio de trabajo del constructor. El respaldo `entregas/mairiver/archivo-local/index-8230b5b.html` coincide con esa portada según su suma SHA-256. El registro de desarrollo recoge el estado del sitio, sus pruebas y los pendientes, incluido el destino real del formulario.
